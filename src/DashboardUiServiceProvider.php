@@ -1,12 +1,12 @@
 <?php
 
-namespace VendorName\Skeleton;
+namespace John Pardo\DashboardUi;
 
 use Spatie\LaravelPackageTools\Package;
 use Spatie\LaravelPackageTools\PackageServiceProvider;
-use VendorName\Skeleton\Commands\SkeletonCommand;
+use John Pardo\DashboardUi\Commands\DashboardUiCommand;
 
-class SkeletonServiceProvider extends PackageServiceProvider
+class DashboardUiServiceProvider extends PackageServiceProvider
 {
     public function configurePackage(Package $package): void
     {
@@ -16,10 +16,10 @@ class SkeletonServiceProvider extends PackageServiceProvider
          * More info: https://github.com/spatie/laravel-package-tools
          */
         $package
-            ->name('skeleton')
+            ->name('dashboard-ui')
             ->hasConfigFile()
             ->hasViews()
-            ->hasMigration('create_migration_table_name_table')
-            ->hasCommand(SkeletonCommand::class);
+            ->hasMigration('create_dashboard_ui_table')
+            ->hasCommand(DashboardUiCommand::class);
     }
 }

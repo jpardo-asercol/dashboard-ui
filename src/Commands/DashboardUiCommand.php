@@ -1,12 +1,12 @@
 <?php
 
-namespace VendorName\Skeleton\Commands;
+namespace John Pardo\DashboardUi\Commands;
 
 use Illuminate\Console\Command;
 
-class SkeletonCommand extends Command
+class DashboardUiCommand extends Command
 {
-    public $signature = 'skeleton';
+    public $signature = 'dashboard-ui';
 
     public $description = 'My command';
 
